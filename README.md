@@ -1,13 +1,13 @@
 # Demo Calculator
 
-A simple Python calulator with basic arithmatic operations.
+A simple Python calculator with basic arithmetic operations.
 
-## Fetures
+## Features
 
 - Addition
-- Subraction
+- Subtraction
 - Multiplication
-- Division (with zero-devision protection)
+- Division (with zero-division protection)
 
 ## Usage
 
